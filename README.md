@@ -1,6 +1,6 @@
-# data_check.py – Illumina Run Completeness Verification Script
+# integrity_check.py – Illumina Run Completeness Verification Script
 
-`data_check.py` is a new, single source of truth script for validating the presence of expected file content within Illumina (NovaSeq & NextSeq) runfolders. It replaces the older checksum-based helpers and is
+`integrity_check.py` is a new, single source of truth script for validating the presence of expected file content within Illumina (NovaSeq & NextSeq) runfolders. It replaces the older checksum-based helpers and is
 designed to be used in combination with Server Message Block signing in existing Samba shares to ensure data integrity after files are transferred from remote sequencer workstations to the local bioinformatics workstations.
 
 ## Requirements
@@ -105,7 +105,7 @@ flowchart TD
 ## Quick start
 
 ```bash
-python3 data_check.py /media/data1/share/251204_A01229_0641_AHGCTNDRX7
+python3 integrity_check.py /media/data1/share/251204_A01229_0641_AHGCTNDRX7
 ```
 
 Point the script at the **run root** (the folder that contains the XML files and
